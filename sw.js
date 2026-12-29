@@ -1,8 +1,8 @@
 // Hierro sin internet. Los archivos se guardan en IndexedDB y no en Cache Storage,
 // porque otra app del mismo dominio puede borrar todas las cachés al actualizarse.
 // Si cambias algún archivo distinto de index.html, sube este número:
-const VERSION = 1;
-const FILES = ['index.html', 'manifest.webmanifest', 'barlow-400.woff2', 'barlow-600.woff2', 'barlow-condensed-700.woff2', 'icon-192.png', 'icon-512.png', 'icon-maskable.png', 'apple-touch-icon.png'];
+const VERSION = 2;
+const FILES = ['index.html', 'manifest.webmanifest', 'grenze-700.woff2', 'barlow-400.woff2', 'barlow-600.woff2', 'barlow-condensed-700.woff2', 'icon-192.png', 'icon-512.png', 'icon-maskable.png', 'apple-touch-icon.png'];
 const BASE = new URL('./', self.location).href;
 
 let dbp;
